@@ -1,0 +1,1 @@
+I was in the midst of tutoring and coded this class to generate a integer value of size 1 to 5 digits long who that was returned as a string. So I found it fun enough to upload. 
